@@ -20,6 +20,30 @@ A full-stack role-based access control (RBAC) application with:
 - Users management for admin
 - Auto admin seeding on server start when seed env values are present
 
+## Screenshots
+
+All project screenshots are stored in the `images/` folder.
+
+### 1. Admin Dashboard
+
+![Admin Dashboard](images/admin1.png)
+
+### 2. Admin Records Management
+
+![Admin Records](images/adminRecords.png)
+
+### 3. Admin Users: Activate/Deactivate Accounts
+
+![Admin Users Management](images/adminUsers-CanMakeActiveOrInactive.png)
+
+### 4. Access Control View
+
+![Access Given](images/accessGiven.png)
+
+### 5. Inactive Account State
+
+![Account Inactive](images/ShowingAccountInactive.png)
+
 ## Tech Stack
 
 ### Backend
